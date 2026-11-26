@@ -369,6 +369,74 @@ def login_account():
 
 
 # ============================================================
+# UPDATE USER PROFILE
+# ============================================================
+
+@app.route("/account/profile", methods=["PUT"])
+def update_account_profile():
+    user = get_authenticated_user()
+
+    if not user:
+        return jsonify({
+            "status": "error",
+            "message": "Please log in again."
+        }), 401
+
+    payload = request.get_json(silent=True) or {}
+    profile = payload.get("profile")
+
+    if not isinstance(profile, dict):
+        return jsonify({
+            "status": "error",
+            "message": "Invalid profile information."
+        }), 400
+
+    full_name = str(profile.get("fullName", "")).strip()
+    email = str(profile.get("email", "")).strip().lower()
+
+    if not full_name or not email:
+        return jsonify({
+            "status": "error",
+            "message": "Full name and email are required."
+        }), 400
+
+    profile = {
+        **profile,
+        "fullName": full_name,
+        "email": email
+    }
+
+    try:
+        with get_account_db() as connection:
+            connection.execute(
+                """
+                UPDATE users
+                SET full_name = ?,
+                    email = ?,
+                    profile_json = ?
+                WHERE id = ?
+                """,
+                (
+                    full_name,
+                    email,
+                    __import__("json").dumps(profile),
+                    user["id"]
+                )
+            )
+
+        return jsonify({
+            "status": "success",
+            "message": "Profile updated successfully.",
+            "profile": profile
+        }), 200
+
+    except (sqlite3.IntegrityError, psycopg2.IntegrityError):
+        return jsonify({
+            "status": "error",
+            "message": "Unable to update profile."
+        }), 400
+
+# ============================================================
 # RESTORE ACCOUNT DATA
 # ============================================================
 

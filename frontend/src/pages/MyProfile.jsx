@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import "./MyProfile.css";
+import { API_BASE_URL } from "../api";
 
 const PROFILE_KEY = "mindnutri_user_profile";
 
@@ -88,7 +89,7 @@ setForm((previous) => ({ ...previous, [name]: value }));
 setMessage("");
 };
 
-const handleSave = (event) => {
+const handleSave = async (event) => {
 event.preventDefault();
 
 const fullName = String(form.fullName || "").trim();
@@ -138,18 +139,45 @@ const updatedProfile = {
   weight: form.weight === "" ? "" : String(weight),
 };
 
+
 try {
-  localStorage.setItem(PROFILE_KEY, JSON.stringify(updatedProfile));
-  setProfile(updatedProfile);
-  setForm(updatedProfile);
+  const token = localStorage.getItem("mindnutri_auth_token");
+
+  if (!token) {
+    throw new Error("Please log in again.");
+  }
+
+  const response = await fetch(`${API_BASE_URL}/account/profile`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify({
+      profile: updatedProfile,
+    }),
+  });
+
+  const result = await response.json();
+
+  if (!response.ok || result.status !== "success") {
+    throw new Error(result.message || "Unable to update profile.");
+  }
+
+  const savedProfile = result.profile || updatedProfile;
+
+  localStorage.setItem(PROFILE_KEY, JSON.stringify(savedProfile));
+  setProfile(savedProfile);
+  setForm(savedProfile);
   setIsEditing(false);
   setMessageType("success");
   setMessage("Your profile has been saved successfully.");
   window.dispatchEvent(new Event("mindnutri-profile-updated"));
+
 } catch (error) {
   console.error("Unable to save profile:", error);
   setMessageType("error");
-  setMessage("Unable to save your profile on this device.");
+  setMessage(error.message || "Unable to save your profile.");
 }
 
 };
