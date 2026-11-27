@@ -234,53 +234,32 @@ The trained models are stored locally in the project repository and used by the 
 
 
 
-\---
+---
 
 
-
-\## 🛠️ Technology Stack
-
-
+## 🛠️ Technology Stack
 
 | Layer | Technologies |
-
 |---|---|
-
 | Frontend | React 19, JavaScript, CSS |
-
 | Build Tool | Vite |
-
 | Routing | React Router |
-
 | Charts | Recharts |
-
 | Backend | Python, Flask |
-
 | API | Flask-CORS |
-
 | Machine Learning | Scikit-learn |
-
 | NLP | NLTK, TF-IDF |
-
 | Data Processing | Pandas, NumPy, SciPy |
-
 | Model Storage | Joblib |
-
 | Database | PostgreSQL |
-
 | Database Hosting | Neon |
-
 | Deployment | Render |
+| Version Control | Git & GitHub |
 
-| Version Control | Git \& GitHub |
-
-
-
-\---
+---
 
 
-
-\## 🏗️ Project Architecture
+## 🏗️ Project Architecture
 
 
 
