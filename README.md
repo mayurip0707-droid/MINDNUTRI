@@ -152,47 +152,47 @@ It combines local Machine Learning and Natural Language Processing (NLP) with li
 
 ### Dashboard
 
-![Dashboard Top](docs/screenshots/dashboard-top.png)
+![Dashboard Top](docs/screenshots/02-dashboard-top.png)
 
 
 
-![Dashboard Bottom](docs/screenshots/dashboard-bottom.png)
+![Dashboard Bottom](docs/screenshots/03-dashboard-bottom.png)
 
 
 
 ### Mood Journal
 
-![Mood Journal](docs/screenshots/mood-journal.png)
+![Mood Journal](docs/screenshots/04-mood-journal.png)
 
 
 
 ### Stress Assessment
 
-![Stress Assessment](docs/screenshots/stress-assessment.png)
+![Stress Assessment](docs/screenshots/05-stress-assessment.png)
 
 
 
 ### Nutrition Logger
 
-![Nutrition Logger](docs/screenshots/nutrition.png)
+![Nutrition Logger](docs/screenshots/06-nutrition.png)
 
 
 
 ### Sleep Tracker
 
-![Sleep Tracker](docs/screenshots/sleep-tracker.png)
+![Sleep Tracker](docs/screenshots/07-sleep-tracker.png)
 
 
 
 ### Wellness Analytics
 
-![Wellness Analytics](docs/screenshots/wellness-analytics.png)
+![Wellness Analytics](docs/screenshots/08-wellness-analytics.png)
 
 
 
 ### Weekly Wellness Report
 
-![Weekly Wellness Report](docs/screenshots/weekly-report.png)
+![Weekly Wellness Report](docs/screenshots/09-weekly-report.png)
 
 
 
