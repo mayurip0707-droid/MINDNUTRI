@@ -1,8 +1,8 @@
-\# MINDNUTRI — Your Mental \& Nutritional Wellness Companion
+﻿# MINDNUTRI — Your Mental \& Nutritional Wellness Companion
 
 
 
-\*\*Understand yourself. Live better.\*\*
+**Understand yourself. Live better.**
 
 
 
@@ -14,193 +14,193 @@ It combines local Machine Learning and Natural Language Processing (NLP) with li
 
 
 
-\*\*Local Engine \& Zero External AI APIs\*\*
+**Local Engine \& Zero External AI APIs**
 
 
 
-\---
+---
 
 
 
-\## 🌿 Key Features
+## 🌿 Key Features
 
 
 
-\### 1. Dashboard
+### 1. Dashboard
 
-\- Personalized wellness dashboard.
+- Personalized wellness dashboard.
 
-\- Overview of lifestyle and wellness activities.
+- Overview of lifestyle and wellness activities.
 
-\- Quick access to different wellness modules.
+- Quick access to different wellness modules.
 
 
 
-\### 2. Mood Journal
+### 2. Mood Journal
 
-\- Record daily moods and personal reflections.
+- Record daily moods and personal reflections.
 
-\- Local NLP-based sentiment classification.
+- Local NLP-based sentiment classification.
 
-\- Emotion detection using trained Machine Learning models.
+- Emotion detection using trained Machine Learning models.
 
-\- Emotion categories include happiness, sadness, stress, anger, calm, and fear.
+- Emotion categories include happiness, sadness, stress, anger, calm, and fear.
 
 
 
-\### 3. Stress Assessment
+### 3. Stress Assessment
 
-\- Machine Learning-based stress prediction.
+- Machine Learning-based stress prediction.
 
-\- Stress score and category assessment.
+- Stress score and category assessment.
 
-\- View stress assessment history.
+- View stress assessment history.
 
 
 
-\### 4. Nutrition Logger
+### 4. Nutrition Logger
 
-\- Track daily food intake and nutrition.
+- Track daily food intake and nutrition.
 
-\- Monitor calories, protein, carbohydrates, and fats.
+- Monitor calories, protein, carbohydrates, and fats.
 
-\- Meal-wise food logging.
+- Meal-wise food logging.
 
-\- Daily hydration tracking.
+- Daily hydration tracking.
 
 
 
-\### 5. Sleep Tracker
+### 5. Sleep Tracker
 
-\- Record sleep and wake-up times.
+- Record sleep and wake-up times.
 
-\- Monitor sleep duration.
+- Monitor sleep duration.
 
-\- Track sleep patterns and history.
+- Track sleep patterns and history.
 
 
 
-\### 6. Goals \& Action Plan
+### 6. Goals \& Action Plan
 
-\- Set personal wellness goals.
+- Set personal wellness goals.
 
-\- Track progress towards lifestyle targets.
+- Track progress towards lifestyle targets.
 
-\- Follow practical wellness action plans.
+- Follow practical wellness action plans.
 
 
 
-\### 7. Weekly Wellness Report
+### 7. Weekly Wellness Report
 
-\- Review weekly wellness activity.
+- Review weekly wellness activity.
 
-\- View summarized lifestyle progress.
+- View summarized lifestyle progress.
 
-\- Print wellness reports.
+- Print wellness reports.
 
 
 
-\### 8. Wellness Insights
+### 8. Wellness Insights
 
-\- View insights based on recorded wellness activities.
+- View insights based on recorded wellness activities.
 
-\- Understand lifestyle patterns and progress.
+- Understand lifestyle patterns and progress.
 
 
 
-\### 9. Wellness Analytics
+### 9. Wellness Analytics
 
-\- Visualize wellness trends through interactive charts.
+- Visualize wellness trends through interactive charts.
 
-\- Explore mood, stress, sleep, nutrition, and hydration data.
+- Explore mood, stress, sleep, nutrition, and hydration data.
 
-\- View different analysis periods.
+- View different analysis periods.
 
 
 
-\### 10. Menstrual Wellness
+### 10. Menstrual Wellness
 
-\- Track menstrual cycle information.
+- Track menstrual cycle information.
 
-\- Record symptoms and period history.
+- Record symptoms and period history.
 
-\- View estimated cycle phases and predictions.
+- View estimated cycle phases and predictions.
 
 
 
-\### 11. My Profile
+### 11. My Profile
 
-\- Manage personal profile information.
+- Manage personal profile information.
 
-\- Maintain account-related information.
+- Maintain account-related information.
 
 
 
-\---
+---
 
 
 
-\## 📸 Screenshots
+## 📸 Screenshots
 
 
 
-\### Home Page
+### Home Page
 
-!\[Home Page](docs/screenshots/home.png)
+![Home Page](docs/screenshots/home.png)
 
 
 
-\### Dashboard
+### Dashboard
 
-!\[Dashboard Top](docs/screenshots/dashboard-top.png)
+![Dashboard Top](docs/screenshots/dashboard-top.png)
 
 
 
-!\[Dashboard Bottom](docs/screenshots/dashboard-bottom.png)
+![Dashboard Bottom](docs/screenshots/dashboard-bottom.png)
 
 
 
-\### Mood Journal
+### Mood Journal
 
-!\[Mood Journal](docs/screenshots/mood-journal.png)
+![Mood Journal](docs/screenshots/mood-journal.png)
 
 
 
-\### Stress Assessment
+### Stress Assessment
 
-!\[Stress Assessment](docs/screenshots/stress-assessment.png)
+![Stress Assessment](docs/screenshots/stress-assessment.png)
 
 
 
-\### Nutrition Logger
+### Nutrition Logger
 
-!\[Nutrition Logger](docs/screenshots/nutrition.png)
+![Nutrition Logger](docs/screenshots/nutrition.png)
 
 
 
-\### Sleep Tracker
+### Sleep Tracker
 
-!\[Sleep Tracker](docs/screenshots/sleep-tracker.png)
+![Sleep Tracker](docs/screenshots/sleep-tracker.png)
 
 
 
-\### Wellness Analytics
+### Wellness Analytics
 
-!\[Wellness Analytics](docs/screenshots/wellness-analytics.png)
+![Wellness Analytics](docs/screenshots/wellness-analytics.png)
 
 
 
-\### Weekly Wellness Report
+### Weekly Wellness Report
 
-!\[Weekly Wellness Report](docs/screenshots/weekly-report.png)
+![Weekly Wellness Report](docs/screenshots/weekly-report.png)
 
 
 
-\---
+---
 
 
 
-\## 🧠 Machine Learning \& NLP
+## 🧠 Machine Learning \& NLP
 
 
 
@@ -208,21 +208,21 @@ MINDNUTRI uses locally trained Machine Learning models and NLP techniques.
 
 
 
-\*\*Technologies and techniques:\*\*
+**Technologies and techniques:**
 
-\- TF-IDF Vectorization
+- TF-IDF Vectorization
 
-\- N-gram text features
+- N-gram text features
 
-\- Logistic Regression
+- Logistic Regression
 
-\- Sentiment Classification
+- Sentiment Classification
 
-\- Emotion Detection
+- Emotion Detection
 
-\- Stress Prediction
+- Stress Prediction
 
-\- Joblib model serialization
+- Joblib model serialization
 
 
 
@@ -230,7 +230,7 @@ The trained models are stored locally in the project repository and used by the 
 
 
 
-\*\*No external AI APIs are used.\*\* The application does not depend on OpenAI, Gemini, ChatGPT, Claude, or Hugging Face APIs.
+**No external AI APIs are used.** The application does not depend on OpenAI, Gemini, ChatGPT, Claude, or Hugging Face APIs.
 
 
 
@@ -277,7 +277,7 @@ MINDNUTRI/
 
 │   └── nutrition/
 
-│       └── nutrition\_engine.py
+│       └── nutrition_engine.py
 
 │
 
@@ -301,7 +301,7 @@ MINDNUTRI/
 
 │   ├── mood/
 
-│   │   └── mood\_engine.py
+│   │   └── mood_engine.py
 
 │   ├── models/
 
@@ -321,15 +321,15 @@ MINDNUTRI/
 
 
 
-\---
+---
 
 
 
-\## ⚙️ Installation \& Setup
+## ⚙️ Installation \& Setup
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
@@ -337,15 +337,15 @@ Install the following before running the project:
 
 
 
-\- Python
+- Python
 
-\- Node.js and npm
+- Node.js and npm
 
-\- PostgreSQL database (Neon can be used)
+- PostgreSQL database (Neon can be used)
 
 
 
-\### 1. Clone the Repository
+### 1. Clone the Repository
 
 
 
@@ -359,7 +359,7 @@ cd MINDNUTRI
 
 
 
-\### 2. Backend Setup
+### 2. Backend Setup
 
 
 
@@ -381,7 +381,7 @@ Activate the virtual environment.
 
 
 
-\*\*Windows:\*\*
+**Windows:**
 
 
 
@@ -405,7 +405,7 @@ pip install -r requirements.txt
 
 
 
-Configure the PostgreSQL connection using the `DATABASE\_URL` environment variable. Use your own PostgreSQL connection string and keep database credentials private.
+Configure the PostgreSQL connection using the `DATABASE_URL` environment variable. Use your own PostgreSQL connection string and keep database credentials private.
 
 
 
@@ -433,7 +433,7 @@ http://127.0.0.1:5000
 
 
 
-\### 3. Frontend Setup
+### 3. Frontend Setup
 
 
 
@@ -457,7 +457,7 @@ Configure the frontend environment variable:
 
 ```text
 
-VITE\_API\_BASE\_URL=http://127.0.0.1:5000
+VITE_API_BASE_URL=http://127.0.0.1:5000
 
 ```
 
@@ -479,49 +479,49 @@ Open the local URL displayed by Vite in your browser.
 
 
 
-\---
+---
 
 
 
-\## 🌐 Live Demo
+## 🌐 Live Demo
 
 
 
-\*\*Frontend:\*\*  
+**Frontend:**  
 
 https://mindnutri-frontend.onrender.com/
 
 
 
-\*\*Backend:\*\*  
+**Backend:**  
 
 https://mindnutri-backend.onrender.com
 
 
 
-\---
+---
 
 
 
-\## 🔐 Data \& Privacy
+## 🔐 Data \& Privacy
 
 
 
-\- PostgreSQL is used for account-related data storage.
+- PostgreSQL is used for account-related data storage.
 
-\- Backend database connectivity is configured through environment variables.
+- Backend database connectivity is configured through environment variables.
 
-\- Sensitive credentials and database connection strings should never be committed to GitHub.
+- Sensitive credentials and database connection strings should never be committed to GitHub.
 
-\- Local Machine Learning models are used for prediction and text analysis.
-
-
-
-\---
+- Local Machine Learning models are used for prediction and text analysis.
 
 
 
-\## 🎯 Project Objective
+---
+
+
+
+## 🎯 Project Objective
 
 
 
@@ -533,11 +533,11 @@ It aims to encourage self-awareness, healthy habits, and informed lifestyle deci
 
 
 
-\---
+---
 
 
 
-\## ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -545,19 +545,19 @@ MINDNUTRI is a wellness companion developed for educational purposes and lifesty
 
 
 
-It is \*\*not a medical diagnosis system\*\* and does not replace professional medical, psychological, or nutritional advice.
+It is **not a medical diagnosis system** and does not replace professional medical, psychological, or nutritional advice.
 
 
 
-\---
+---
 
 
 
-\## 👩‍💻 Developed As
+## 👩‍💻 Developed As
 
 
 
-\*\*Final Year B.Sc. Data Science Project\*\*
+**Final Year B.Sc. Data Science Project**
 
 
 
@@ -565,5 +565,6 @@ MINDNUTRI — Your Mental \& Nutritional Wellness Companion
 
 
 
-\*\*Built with React, Flask, Machine Learning, NLP, and PostgreSQL.\*\*
+**Built with React, Flask, Machine Learning, NLP, and PostgreSQL.**
+
 
