@@ -146,7 +146,7 @@ It combines local Machine Learning and Natural Language Processing (NLP) with li
 
 ### Home Page
 
-![Home Page](docs/screenshots/home.png)
+![Home Page](docs/screenshots/01-home.png)
 
 
 
@@ -531,5 +531,3 @@ MINDNUTRI — Your Mental \& Nutritional Wellness Companion
 
 
 **Built with React, Flask, Machine Learning, NLP, and PostgreSQL.**
-
-
