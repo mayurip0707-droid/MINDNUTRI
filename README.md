@@ -261,69 +261,34 @@ The trained models are stored locally in the project repository and used by the 
 
 ## 🏗️ Project Architecture
 
-
-
-```text
-
-MINDNUTRI/
-
+<pre>
+<a href="https://github.com/mayurip0707-droid/MINDNUTRI">MINDNUTRI/</a>
 │
-
-├── backend/
-
-│   ├── app.py
-
-│   ├── requirements.txt
-
-│   └── nutrition/
-
-│       └── nutrition_engine.py
-
+├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/backend">backend/</a>
+│   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/backend/app.py">app.py</a>
+│   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/backend/requirements.txt">requirements.txt</a>
+│   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/backend/nutrition">nutrition/</a>
+│       └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/backend/nutrition/nutrition_engine.py">nutrition_engine.py</a>
 │
-
-├── frontend/
-
-│   ├── src/
-
-│   │   ├── pages/
-
-│   │   ├── MoodJournal.jsx
-
-│   │   ├── App.jsx
-
-│   │   └── api.js
-
-│   └── package.json
-
+├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/frontend">frontend/</a>
+│   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/frontend/src">src/</a>
+│   │   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/frontend/src/pages">pages/</a>
+│   │   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/frontend/src/MoodJournal.jsx">MoodJournal.jsx</a>
+│   │   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/frontend/src/App.jsx">App.jsx</a>
+│   │   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/frontend/src/api.js">api.js</a>
+│   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/frontend/package.json">package.json</a>
 │
-
-├── ml/
-
-│   ├── mood/
-
-│   │   └── mood_engine.py
-
-│   ├── models/
-
-│   └── data/
-
+├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/ml">ml/</a>
+│   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/ml/mood">mood/</a>
+│   │   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/ml/mood/mood_engine.py">mood_engine.py</a>
+│   ├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/ml/models">models/</a>
+│   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/ml/data">data/</a>
 │
-
-├── docs/
-
-│   └── screenshots/
-
+├── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/docs">docs/</a>
+│   └── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/tree/main/docs/screenshots">screenshots/</a>
 │
-
-└── README.md
-
-```
-
-
-
----
-
-
+└── <a href="https://github.com/mayurip0707-droid/MINDNUTRI/blob/main/README.md">README.md</a>
+</pre>
 
 ## ⚙️ Installation \& Setup
 
